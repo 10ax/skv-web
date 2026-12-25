@@ -1134,11 +1134,6 @@ packages:
     resolution: {integrity: sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==}
     engines: {node: '>= 6'}
 
-  cssesc@3.0.0:
-    resolution: {integrity: sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==}
-    engines: {node: '>=4'}
-    hasBin: true
-
   csstype@3.0.9:
     resolution: {integrity: sha512-rpw6JPxK6Rfg1zLOYCSwle2GFOOsnjmDYDaBwEcwoOg4qlsIVCN789VkBZDJAGi4T07gI4YSutR43t9Zz4Lzuw==}
 
@@ -2269,8 +2264,8 @@ packages:
     peerDependencies:
       postcss: ^8.2.14
 
-  postcss-selector-parser@6.0.6:
-    resolution: {integrity: sha512-9LXrvaaX3+mcv5xkg5kFwqSzSH1JIObIx51PrndZwlmznwXRfxMddDvo9gve3gVR8ZTKgoFDdWkbRFmEhT4PMg==}
+  postcss-selector-parser@6.1.6:
+    resolution: {integrity: sha512-BK87/Qgti3DIcgS2PaCVoteFIkjIFvCJBizZDIVSjdlFNg4Jv+SRqbN2JONb/qQUH4ZFqfXYF+izg15W2HVRvA==}
     engines: {node: '>=4'}
 
   postcss-value-parser@3.3.1:
@@ -3844,8 +3839,6 @@ snapshots:
 
   css-what@6.2.2: {}
 
-  cssesc@3.0.0: {}
-
   csstype@3.0.9: {}
 
   damerau-levenshtein@1.0.8: {}
@@ -5086,11 +5079,10 @@ snapshots:
   postcss-nested@5.0.6(postcss@8.4.31):
     dependencies:
       postcss: 8.4.31
-      postcss-selector-parser: 6.0.6
+      postcss-selector-parser: 6.1.6
 
-  postcss-selector-parser@6.0.6:
+  postcss-selector-parser@6.1.6:
     dependencies:
-      cssesc: 3.0.0
       util-deprecate: 1.0.2
 
   postcss-value-parser@3.3.1: {}
@@ -5138,7 +5130,7 @@ snapshots:
       commander: 6.2.1
       glob: 7.1.7
       postcss: 8.4.31
-      postcss-selector-parser: 6.0.6
+      postcss-selector-parser: 6.1.6
 
   queue-microtask@1.2.3: {}
 
@@ -5530,7 +5522,7 @@ snapshots:
       postcss-js: 3.0.3
       postcss-load-config: 3.1.0
       postcss-nested: 5.0.6(postcss@8.4.31)
-      postcss-selector-parser: 6.0.6
+      postcss-selector-parser: 6.1.6
       postcss-value-parser: 4.1.0
       pretty-hrtime: 1.0.3
       purgecss: 4.0.3
